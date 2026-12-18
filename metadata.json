@@ -1,0 +1,6 @@
+{
+  "name": "Movie Magic",
+  "description": "More Than Just A Booking — Immersive 3D cinema discovery, theatre exploration, interactive seat booking, and live in-seat snack delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

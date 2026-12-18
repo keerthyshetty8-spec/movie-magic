@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+server/data/*.db
+server/data/*.db-*
+server/data/store.json
+__pycache__/
+*.pyc
+.venv/
+venv/
